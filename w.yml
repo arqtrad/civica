@@ -243,7 +243,7 @@ type:
       vocab       : "TAM"
       refid       : "04.2"
 layout: "layouts/obra.njk"
-tags: [ "civico", "edificio" ]
+tags: [ "w", "civico", "edificio" ]
 css:
   - "/assets/leaflet/leaflet.css"
   - "/assets/timelinejs/css/timeline.css"
