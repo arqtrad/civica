@@ -4,8 +4,8 @@ layout: "layouts/archive.njk"
 excerpt: >
   Todas as edificações cadastradas neste projeto de pesquisa.
 header:
-  teaser        : "/assets/media/an-teaser.jpg"
-  overlay_image : "/assets/media/an-overlay.jpg"
+  overlay_image : "https://i.pinimg.com/originals/f8/3e/fb/f83efb2810cb7ae3e05ca3a47afbf7ee.jpg"
+  teaser        : "https://tradicional.arq.br/media/an-teaser.jpg"
   overlay_filter: 0.7
   caption       : "Antiga sede do Arquivo Nacional à praça da República, 1905"
   actions:

@@ -223,10 +223,10 @@ relation:
 # Os campos abaixo referem-se a informações de formatação da ficha.    #
 ########################################################################
 header:
-  teaser        : "/assets/media/an-teaser.jpg"
-  overlay_image : "/assets/media/an-overlay.jpg"
+  teaser        : "https://tradicional.arq.br/media/an-teaser.jpg"
+  # overlay_image: "https://i.pinimg.com/originals/f8/3e/fb/f83efb2810cb7ae3e05ca3a47afbf7ee.jpg"
   overlay_filter: 0.7
-  caption       : "Antiga sede do Arquivo Nacional à praça da República, 1905"
+  # caption       : "Antiga sede do Arquivo Nacional à praça da República, 1905"
 # Registro de modificações na ficha:
 # log:
 #   - date: 
