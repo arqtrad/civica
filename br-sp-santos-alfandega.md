@@ -33,11 +33,6 @@ coverage:
         text:
           headline: "Construção"
           text: "Período provável de construção da Antiga Alfândega
-        media:
-          url: https://placehold.co/600x400
-          caption: "Legenda"
-          credit: #
-          alt: #
         start_date:
           year: "1876"
         end_date:
