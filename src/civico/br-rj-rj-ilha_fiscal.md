@@ -20,34 +20,29 @@ coverage:
         - type: "corporate"
           text: "Baía de Guanabara"
       city   : "Rio de Janeiro"
-      state  : "Rio de Janeiro"
-      country: "BR"
+      state  : BR-RJ
+      country: BR
       locationHistoric:
         - "São Sebastião do Rio de Janeiro"
   temporal:
-    events:
-      - type: "creation"
-        text:
-          headline: "Construção"
-          text: "Período provável de construção da Ilha Fiscal"
-        media:
-          url: https://placehold.co/600x400
-          caption: "Legenda"
-          credit: #
-          alt: #
-        start_date:
-          year: "1881"
-        end_date:
-          year: "1889"
-        display_date: "c. 1881-89"
-      - text:
-          headline: "Mudança de atribuição"
-        start_date:
-          year: "1998"
+    - type: "creation"
+      text:
+        headline: "Construção"
+      start_date:
+        year: "1881"
+      end_date:
+        year: "1889"
+      display_date: "1881-89"
+    - type: "other"
+      text:
+        headline: "Mudança de atribuição"
+      start_date:
+        year: "1998"
   stylePeriod:
     - text : "Neogótico"
       vocab: "Wikidata"
       refid: "Q186363"
+      href : "https://wikidata.org/wiki/Q186363"
 identifier:
   - source: "Inepac–RJ"
     refid : "E-18/001.177/90"
@@ -79,4 +74,5 @@ log:
 > Em 1999, a Ilha Fiscal foi aberta à visitação pública.
 > 
 >  <footer class="figure-caption">Texto reproduzido
->  da <cite>Diretoria do Patrimônio Histórico e Documentação da Marinha<cite>, DPHDM</footer>
+>  da <cite>Diretoria do Patrimônio Histórico e Documentação da 
+>  Marinha</cite>, DPHDM</footer>

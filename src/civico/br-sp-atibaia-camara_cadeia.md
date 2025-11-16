@@ -3,8 +3,8 @@ title : "Casa de Camâra e Cadeia"
 date  : 2024-04-24
 author: Sara Guimarães de Oliveira
 excerpt: >-
-  Exemplar eclético da primeira metade do século XIX construído em taipa de
-  pilão
+  Exemplar eclético da primeira metade do século XIX construído em taipa
+  de pilão.
 alternative:
   - "Cadeia Pública de Atibaia"
   - "Cadeia Velha"
@@ -16,7 +16,8 @@ contributor:
     type : "personal"
     vocab: "Wikidata"
     refid: "Q85633951"
-    role : "restaurador"
+    href : "https://wikidata.org/wiki/Q85633951"
+    role : "restoration"
 coverage:
   spatial:
     location:
@@ -29,31 +30,24 @@ coverage:
           Praça Bento Paes, s/n<br />
           12940-810
       city   : "Atibaia"
-      state  : "São Paulo"
-      country: "BR"
+      state  : BR-SP
+      country: BR
       locationHistoric:
         - "Cidade das Flores"
   temporal:
-    events:
-      - type: "creation"
-        text:
-          headline: "Construção"
-          text: "Período provável de construção da Casa de Camara e Cadeia de Atibaia"
-        media:
-          url: https://placehold.co/600x400
-          caption: "Legenda"
-          credit: "ArPDF"
-          alt: #
-        start_date:
-          year: "1834"
-        end_date:
-          year: "1836"
-        display_date: "c. 1834-36"
-      - type: "restoration"
-        text:
-          headline: "Descaracterização"
-        start_date:
-          year: "1958"
+    - type: "creation"
+      text:
+        headline: "Construção"
+      start_date:
+        year: "1834"
+      end_date:
+        year: "1836"
+      display_date: "1834-36"
+    - type: "restoration"
+      text:
+        headline: "Descaracterização"
+      start_date:
+        year: "1958"
 identifier:
   - source: "Iphan"
     refid : "n.º inscr. 312, vol. 1, f. 052, 23/08/1955"
@@ -73,4 +67,4 @@ log:
 > Conti.
 >
 > <footer class="figure-caption">Texto reproduzido
-> do <cite>IPatrimônio</footer>
+> do <cite>IPatrimônio</cite></footer>

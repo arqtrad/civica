@@ -10,6 +10,7 @@ creator:
     type: "personal"
     vocab: "Wikidata"
     refid: "Q3262567"
+    href : "https://wikidata.org/wiki/Q3262567"
 coverage:
   spatial:
     location:
@@ -22,28 +23,22 @@ coverage:
           Av. Marechal Deodoro da Fonseca, 193<br />
           55900-000
       city   : "Goiana"
-      state  : "Pernambuco"
-      country: "BR"
+      state  : BR-PE
+      country: BR
   temporal:
-    events:
-      - type: "creation"
-        text:
-          headline: "Construção"
-          text: "Período provável de construção da Casa de Câmara e Cadeia de Goiana"
-        media:
-          url: https://placehold.co/600x400
-          caption: "Legenda"
-          credit: #
-          alt: #
-        start_date:
-          year: "1836"
-        end_date:
-          year: "1847"
-        display_date: "c. 1836-47"
-      - text:
-          headline: "Mudança de atribuição"
-        start_date:
-          year: "1984"
+    - type: "creation"
+      text:
+        headline: "Construção"
+      start_date:
+        year: "1836"
+      end_date:
+        year: "1847"
+      display_date: "c. 1836-47"
+    - type: "other"
+      text:
+        headline: "Mudança de atribuição"
+      start_date:
+        year: "1984"
 identifier:
   - source: "Iphan"
     refid : "Portaria Iphan n.º 07/1988; Processo de Tombamento Iphan 1483-T-2001 “Conjunto Arquitetônico, Urbanístico e Paisagístico do Município de Goiana”"

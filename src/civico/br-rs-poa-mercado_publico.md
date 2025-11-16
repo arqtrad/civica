@@ -13,6 +13,7 @@ creator:
     type : "personal"
     vocab: "Wikidata"
     refid: "Q10285788"
+    href : "https://wikidata.org/wiki/Q10285788"
 coverage:
   spatial:
     location:
@@ -25,33 +26,22 @@ coverage:
           Largo Glênio Peres, Praça Parobé, Av. Júlio de Castilhos e Av. Borges de Medeiros<br />
           90020-050
       city   : "Porto Alegre"
-      state  : "Rio Grande do Sul"
-      country: "BR"
-      locationHistoric:
-        - "Freguesia de São Francisco do Porto dos Casais"
-        - "Porto de Viamão"
-        - "Porto Dornelles"
-        - "Nossa Senhora Madre de Deus de Porto Alegre"
+      state  : BR-RS
+      country: BR
   temporal:
-    events:
-      - type: "creation"
-        text:
-          headline: "Construção"
-          text: "Período provável de construção do Mercado"
-        media:
-          url: https://placehold.co/600x400
-          caption: "Legenda"
-          credit: #
-          alt: #
-        start_date:
-          year: "1864"
-        end_date:
-          year: "1869"
-        display_date: "c. 1864-69"
+    - type: "creation"
+      text:
+        headline: "Construção"
+      start_date:
+        year: "1864"
+      end_date:
+        year: "1869"
+      display_date: "1864-69"
   stylePeriod:
     - text : "Neoclassicismo no Brasil"
       vocab: "Wikidata"
       refid: "Q10336204"
+      href : "https://wikidata.org/wiki/Q10336204"
 identifier:
   - source: "Conselho do Patrimônio Histórico e Cultural"
     refid : "n° 2, p. 2, de 21/12/1979"
@@ -71,4 +61,4 @@ log:
 > metálica. 
 > 
 >  <footer class="figure-caption">Texto reproduzido
->  do <cite>IPatrimônio</footer>
+>  do <cite>IPatrimônio</cite></footer>

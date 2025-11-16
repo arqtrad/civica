@@ -6,19 +6,23 @@ excerpt: >-
   Edifício construído entre 1874 e 1876 para abrigar a Alfândega de
   Florianópolis, organizado em três corpos: um sobrado central e dois
   armazens laterais
+header:
+  teaser: "https://i.pinimg.com/564x/a7/57/b1/a757b1926971f70c5e8df9eb5e20c429.jpg"
+  overlay_image: "https://i.pinimg.com/originals/a7/57/b1/a757b1926971f70c5e8df9eb5e20c429.jpg"
+  caption: "Foto: arquivo do Museu da Memória"
 alternative:
   - "Alfândega"
   - "Antiga Alfândega"
   - "Instituto de Previdência do Estado de Santa Catarina"
   - "Museu de Arte de Santa Catarina"
   - "Iprev"
-contributor:
+creator:
   - name: "Martinho Domiense Pinto Braga"
     type: "personal"
-    role: "responsável pelo plano e execução da obra"
+    role: "creation"
   - name: "José Feliciano Alves"
     type: "personal"
-    role: "responsável pelo plano e execução da obra"
+    role: "creation"
 coverage:
   spatial:
     location:
@@ -31,30 +35,27 @@ coverage:
           Largo da Alfândega<br />
           88010-400
       city   : "Florianópolis"
-      state  : "Santa Catarina"
-      country: "BR"
-      locationHistoric:
-        - "Porto dos Patos"
-        - "Nossa Senhora do Desterro"
+      state  : BR-SC
+      country: BR
   temporal:
-    events:
-      - type: "creation"
-        text:
-          headline: "Construção"
-          text: "Período de construção da Casa da Alfândega"
-        start_date:
-          year: "1874"
-        end_date:
-          year: "1876"
-        display_date: "c. 1874–76"
-      - text:
-          headline: "Mudança de atribuição"
-        start_date:
-          year: "1988"
+    - type: "creation"
+      text:
+        headline: "Construção"
+      start_date:
+        year: "1874"
+      end_date:
+        year: "1876"
+      display_date: "1874–76"
+    - type: "other"
+      text:
+        headline: "Mudança de atribuição"
+      start_date:
+        year: "1988"
   stylePeriod:
     - text : "Neoclassicismo no Brasil"
       vocab: "Wikidata"
       refid: "Q10336204"
+      href : "https://wikidata.org/wiki/Q10336204"
 identifier:
   - source: "Iphan"
     refid : "Inscr. n.º 454, de 10/03/1975"
@@ -73,4 +74,4 @@ log:
 > do Artesanato.
 > 
 > <footer class="figure-caption">Texto reproduzido
-> do <cite>IPatrimônio</footer>
+> do <cite>IPatrimônio</cite></footer>
