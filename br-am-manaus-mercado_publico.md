@@ -1,5 +1,5 @@
 ---
-title : "Mercado Público"
+title : "Mercado Municipal Adolfo Lisboa"
 date  : 2024-04-30
 author: Sara Guimarães de Oliveira
 bibliographicCitation:
@@ -8,7 +8,7 @@ excerpt: >-
   Centro de comércio e abastecimento construído em estrutura metálica e
   inaugurado em 1883
 alternative:
-  - "Mercado Municipal Adolfo Lisboa"
+  - "Mercado Público Municipal"
   - "Mercadão"
 creator:
   - name : "Gustave Eiffel"
@@ -54,6 +54,14 @@ identifier:
 log:
   - date: 2024-04-30
     message: "Completei o fichamento, falta adicionar mídia, docs e dwg"
+header:
+  overlay_image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Mercado_P%C3%BAblico%2C_Manaus_%28AM%29.tif/lossless-page1-2560px-Mercado_P%C3%BAblico%2C_Manaus_%28AM%29.tif.png"
+  teaser: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Mercado_P%C3%BAblico%2C_Manaus_%28AM%29.tif/lossless-page1-320px-Mercado_P%C3%BAblico%2C_Manaus_%28AM%29.tif.png"
+  caption: >
+    Fotografia anônima de 1906. Arquivo Nacional (Brasil),
+    <a href="https://commons.wikimedia.org/wiki/File:Mercado_P%C3%BAblico,_Manaus_(AM).tif">
+      Fundo Afonso Pena, cota BR_RJANRIO_ON_0_FOT_0060_044
+    </a>
 ---
 
 > O Mercado Municipal de Manaus é uma das primeiras edificações em
