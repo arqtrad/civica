@@ -3,14 +3,15 @@ title : "Antiga Alfândega de Santos"
 date  : 2024-04-30
 author: Sara Guimarães de Oliveira
 excerpt: >-
-  Prédio que abrigou a instituição da Alfândega demolido em 1928 para construção do atual edifício da Alfândega de Santos no mesmo local.
+  Prédio que abrigou a instituição da Alfândega demolido em 1928 para
+  construção do atual edifício da Alfândega de Santos no mesmo local.
 alternative:
   - "Alfândega de Santos"
   - "Antiga Alfândega"
 creator:
   - name: "Manoel Ferreira Garcia Redondo"
     type: "personal"
-    role: ëngenheiro inspetor"
+    role: "Engenheiro inspetor"
 coverage:
   spatial:
     location:
@@ -19,11 +20,11 @@ coverage:
       alt : 6.8
       name:
         type: "corporate"
-        text: 
+        text: |
           Praça da República, s/n - Centro, Santos - SP
           11013-000
       city   : "Santos"
-      state  : "São Paulo"
+      state  : "BR-SP"
       country: "BR"
       locationHistoric:
         - "Porto de Santos"
@@ -32,7 +33,7 @@ coverage:
       - type: "creation"
         text:
           headline: "Construção"
-          text: "Período provável de construção da Antiga Alfândega
+          text: "Período provável de construção da Antiga Alfândega"
         start_date:
           year: "1876"
         end_date:
